@@ -1,0 +1,5 @@
+{
+  "name": "FocusFlow Todo",
+  "description": "A sleek, intuitive To-Do List app with Google Login and real-time Firebase sync.",
+  "requestFramePermissions": []
+}
